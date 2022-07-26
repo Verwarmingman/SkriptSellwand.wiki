@@ -17,6 +17,7 @@ on load:
     loadDrops("minecraft:chicken", 1)
     loadDrops("minecraft:cooked_chicken", 2) 
     loadDrops("minecraft:feather", 1) 
+
 </details>
 
 # 2. Supported Economies
