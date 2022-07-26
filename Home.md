@@ -10,6 +10,7 @@ Do not distribute the skript without permission! Thanks in advance :)
 # 1. Create Custom Prices
 Follow the format to add new item prices for specific items. Keep in mind that this will be updated to yml support in the future!
 <details>
+
 on load:
     delete {prices::*}
     #LAYOUT: loadDrops(minecraftname, price per 1)
