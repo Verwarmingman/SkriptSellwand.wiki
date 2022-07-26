@@ -11,12 +11,14 @@ Do not distribute the skript without permission! Thanks in advance :)
 Follow the format to add new item prices for specific items. Keep in mind that this will be updated to yml support in the future!
 <details>
 
+```
 on load:
     delete {prices::*}
     #LAYOUT: loadDrops(minecraftname, price per 1)
     loadDrops("minecraft:chicken", 1)
     loadDrops("minecraft:cooked_chicken", 2) 
     loadDrops("minecraft:feather", 1) 
+```
 
 </details>
 
