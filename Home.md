@@ -27,7 +27,7 @@ Skript Sellwands support essentials/vault economy
 
 # 3. Dependencies
 * Skript v2.6.X
-* SkBee v1.15.1
+* SkBee v2.1.0
 * Vault vLatest
 
 # 4. Support
