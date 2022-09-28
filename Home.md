@@ -1,7 +1,7 @@
 **🥍 Skript Sellwands 🥍 [1.16 1.18] ✨ Custom Item Prices ✨**
 
-This skript allows you to make use sellwands on inventory blocsk. It includes vault balance and sellwand stat support.
-Place the skript inside your /scripts folder, /sk reload robots and the command /sellwand will be available! Only players with permission **sellwands.admin** have access to the command.
+This skript allows you to use sellwands on inventory blocks. It includes vault balance and sellwand stat support.
+Place the skript inside your /scripts folder, /sk reload sellwand and the command /sellwand will be available! Only players with permission **sellwands.admin** have access to the command.
 
 Please message **Pieter#8471** on discord for support or join my discord https://discord.gg/FM6RehvA3E.
 
